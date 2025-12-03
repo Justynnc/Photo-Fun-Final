@@ -1,0 +1,30 @@
+html, 
+body { 
+    background-image: url("Paint.jpg");
+    height:100%;    
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover; 
+}
+  
+canvas {
+  display: block;
+}
+
+h1 {
+  margin:15px;
+  background-color: white;
+  font-size: 30px;
+  text-align: center;
+  color: #0431b8;
+  font-family: "Times New Roman", sans-serif;
+}
+
+p1 {
+  margin:15px;
+  font-size: 20px;
+  text-align: left;
+  color: white;
+  font-family: "Times New Roman", sans-serif;
+}
+  
